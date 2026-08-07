@@ -15,6 +15,8 @@
 
 ## 👩‍💻 About Me
 
+<img align="right" width="170" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+
 Hi 👋 I'm **Pragya Kumari**
 
 🎓 B.Tech Artificial Intelligence & Data Science Student
