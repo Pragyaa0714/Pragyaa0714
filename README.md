@@ -15,7 +15,7 @@
 
 ## 👩‍💻 About Me
 
-<img align="right" width="300" src="https://stockcake.com/i/pixel-developer-girl_2155519_1348705/giphy.gif">
+<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
 Hi 👋 I'm **Pragya Kumari**
 
