@@ -48,50 +48,6 @@ Hi 👋 I'm **Pragya Kumari**
 
 ---
 
-# 🚀 Featured Projects
-
-<div align="center">
-
-<table>
-
-<tr>
-<td width="50%">
-
-### 🚆 Online Reservation System
-
-Java Swing based railway reservation application.
-
-**Tech:**
-- Java
-- Swing GUI
-- Database
-
-⭐ My first major Java project
-
-</td>
-
-<td width="50%">
-
-### 🎮 Number Guessing Game
-
-Console based Java game.
-
-**Concepts Used:**
-- Loops
-- Conditions
-- Random Class
-
-⭐ Built while learning Java
-
-</td>
-</tr>
-
-</table>
-
-</div>
-
----
-
 # 📊 GitHub Stats
 
 <div align="center">
